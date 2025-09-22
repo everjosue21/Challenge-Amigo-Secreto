@@ -1,0 +1,168 @@
+:root {
+  --color-primary: #4B69FD;
+  --color-secondary: #FFF9EB;
+  --color-tertiary: #C4C4C4;
+  --color-button: #fe652b;
+  --color-button-hover: #e55720;
+  --color-reset: #666;
+  --color-reset-hover: #444;
+  --color-text: #444;
+  --color-success: #05DF05;
+  --color-white: #FFF;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background-color: var(--color-primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Layout principal */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+
+/* Banner */
+.header-banner {
+  flex: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+  gap: 20px;
+}
+
+.main-title {
+  font-size: 42px;
+  font-family: "Merriweather", serif;
+  font-weight: 900;
+  font-style: italic;
+  color: var(--color-white);
+  text-align: center;
+}
+
+/* Sección de entrada */
+.input-section {
+  flex: 70%;
+  background-color: var(--color-secondary);
+  border-radius: 48px 48px 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin: 10px 0;
+  text-align: center;
+}
+
+/* Input y botón de añadir */
+.input-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+.input-name {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #000;
+  border-radius: 25px 0 0 25px;
+  font-size: 16px;
+}
+
+.button-add {
+  background-color: var(--color-tertiary);
+  color: var(--color-text);
+  border-radius: 0 25px 25px 0;
+  font-weight: bold;
+}
+
+.button-add:hover {
+  background-color: #a1a1a1;
+}
+
+/* Listas */
+ul {
+  list-style-type: none;
+  color: var(--color-text);
+  font-size: 18px;
+  margin: 20px 0;
+  padding: 0;
+}
+
+#listaAmigos li {
+  margin: 5px 0;
+}
+
+/* Contenedor de botones */
+.button-container {
+  display: flex;
+  gap: 1rem;
+  margin-top: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 2px solid #000;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Botón sortear */
+.button-draw {
+  display: flex;
+  align-items: center;
+  background-color: var(--color-button);
+  color: var(--color-white);
+}
+
+.button-draw img {
+  margin-right: 10px;
+}
+
+.button-draw:hover {
+  background-color: var(--color-button-hover);
+}
+
+/* Botón reiniciar */
+.button-reset {
+  background-color: var(--color-reset);
+  color: var(--color-white);
+}
+
+.button-reset:hover {
+  background-color: var(--color-reset-hover);
+}
+
+/* Resultado */
+.result-text {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--color-success);
+  text-align: center;
+}
